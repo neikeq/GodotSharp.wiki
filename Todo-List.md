@@ -32,3 +32,5 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
   - [ ] Script editor integration. OmniSharp?
 
 There are some other virtual methods that are not yet implemented. They are marked with a TODO comment in code.
+
+<3
