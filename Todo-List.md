@@ -1,6 +1,6 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may have missed something.
 
-- CamelCase methods. May need improving Godot's method binding.
+- [ ] CamelCase methods. May need improving Godot's method binding.
 - [ ] Cache where possible.
 - [ ] Tool scripts.
   - Use an attribute for this.
