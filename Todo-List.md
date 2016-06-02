@@ -1,9 +1,10 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may have missed something.
 
-- [ ] CamelCase methods. May need improving Godot's method binding.
+- [ ] CamelCase methods. This will probably require improving Godot's method binding.
+- [ ] Bindings.
+  - [ ] Call method directly instead of using Variant call. This will definitely require improving Godot's method binding.
 - [ ] Cache where possible.
-- [ ] Tool scripts.
-  - Use an attribute for this.
+- [ ] Tool scripts. Use attributes for this.
 - [ ] Script validation.
 - [ ] Implement `ScriptInstance::set` and `ScriptInstance::get`.
   [ ] `set` is implemented but it was not tested. Need to fix `_set` call, which must be multilevel.
@@ -22,8 +23,7 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Global Scope.
 - [ ] Language Scope (`@C#`)
 - [ ] Signals declaration (if possible).
-- [ ] Exported variables.
-  - Use attributes for this.
+- [ ] Exported variables. Use attributes for this.
 - [ ] Assembly reloading.
   - Required for exported variables, tool scripts and live script reloading (maybe for something else too).
 - [ ] Editor integration.
