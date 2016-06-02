@@ -3,7 +3,7 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Bug: Built-In scripts are not saved.
 - [ ] String
   - [ ] Godot String to System.String marshalling. Already there, but I am not sure I am doing correctly.
-  - [ ] Add extension methods to System.String for the Godot String methods that are missing in System.String.
+  - [ ] Add extension methods to System.String for the Godot String methods that are missing in System.String (or even for the methods that are already in System.String but with different names).
 - [ ] Threads.
   - [ ] Attach threads created by Godot using `mono_thread_attach()`.
 - [ ] Bindings.
