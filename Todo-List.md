@@ -1,7 +1,9 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may have missed something.
 
+- [ ] Threads.
+  - [ ] Attach threads created by Godot using `mono_thread_attach()`.
 - [ ] Bindings.
-  - [ ] Built-in Types. Should we P/Invoke? Should we re-written them entirely in C#? Mix?
+  - [ ] Built-in Types. Should we re-write them entirely in C# and P/Invoke only performance relevant methods?
   - [ ] Global Scope.
   - [ ] Language Scope (`@C#`)
   - [ ] CamelCase methods. This will probably require improving Godot's method binding.
