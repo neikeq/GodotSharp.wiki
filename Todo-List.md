@@ -1,10 +1,15 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may have missed something.
 
 - [ ] Bindings.
+  - [ ] Built-in Types. Should we P/Invoke? Should we re-written them entirely in C#? Mix?
+  - [ ] Global Scope.
+  - [ ] Language Scope (`@C#`)
   - [ ] CamelCase methods. This will probably require improving Godot's method binding.
   - [ ] Call method directly instead of using Variant call. This will definitely require improving Godot's method binding.
 - [ ] Cache where possible.
 - [ ] Tool scripts. Use attributes for this.
+- [ ] Exported variables. Use attributes for this.
+- [ ] Signals declaration (if possible).
 - [ ] Script validation.
 - [ ] Implement `ScriptInstance::set` and `ScriptInstance::get`.
   [ ] `set` is implemented but it was not tested. Need to fix `_set` call, which must be multilevel.
@@ -19,11 +24,6 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Bundle assemblies with PCK.
 - [ ] Loading assemblies from memory.
   - We want this in order to load assemblies from PCK. We can use `mono_image_open_from_data` for this. Problem? It won't load dependencies automatically.
-- [ ] Built-in Types. Should we P/Invoke? Should we re-written them entirely in C#? Mix?
-- [ ] Global Scope.
-- [ ] Language Scope (`@C#`)
-- [ ] Signals declaration (if possible).
-- [ ] Exported variables. Use attributes for this.
 - [ ] Assembly reloading.
   - Required for exported variables, tool scripts and live script reloading (maybe for something else too).
 - [ ] Editor integration.
