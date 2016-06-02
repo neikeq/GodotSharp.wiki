@@ -1,7 +1,7 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may have missed something.
 
-- [ ] CamelCase methods. This will probably require improving Godot's method binding.
 - [ ] Bindings.
+  - [ ] CamelCase methods. This will probably require improving Godot's method binding.
   - [ ] Call method directly instead of using Variant call. This will definitely require improving Godot's method binding.
 - [ ] Cache where possible.
 - [ ] Tool scripts. Use attributes for this.
