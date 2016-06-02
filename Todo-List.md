@@ -1,5 +1,6 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may have missed something.
 
+- [ ] Bug: Built-In scripts are not saved.
 - [ ] Threads.
   - [ ] Attach threads created by Godot using `mono_thread_attach()`.
 - [ ] Bindings.
