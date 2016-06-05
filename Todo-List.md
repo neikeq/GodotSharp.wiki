@@ -1,6 +1,5 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may have missed something.
 
-- [ ] Bug: Built-In scripts are not saved.
 - [ ] String
   - [ ] Godot String to System.String marshalling. Already there, but I am not sure I am doing correctly.
   - [ ] Add extension methods to System.String for the Godot String methods that are missing in System.String (or even for the methods that are already in System.String but with different names).
@@ -33,9 +32,9 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Assembly reloading.
   - Required for exported variables, tool scripts and live script reloading (maybe for something else too).
 - [ ] Editor integration.
-  - [ ] Create projects and solutions automatically when creating a project.
-  - [ ] Creating a C# script should add the script to the project.
-  - [ ] Build from the editor. If possible, we should not force the use of an external editor like MonoDevelop. Should we use `xbuild` for this?
+  - [ ] Create projects and solutions automatically when creating a project. Protobuild?
+  - [ ] Creating a C# script should add the script to the project. Protobuild sync?
+  - [ ] Build from the editor. If possible, we should not force the use of an external editor like MonoDevelop. xbuild?
   - [ ] Script editor integration. OmniSharp?
 
 There are some other virtual methods that are not yet implemented. They are marked with a TODO comment in code.
