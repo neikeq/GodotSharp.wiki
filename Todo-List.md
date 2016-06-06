@@ -13,7 +13,7 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
   - [ ] Call method directly instead of using Variant call. This will definitely require improving Godot's method binding.
 - [ ] Cache where possible.
 - [ ] Tool scripts. Use attributes for this.
-- [ ] Exported variables. Use attributes for this.
+- [ ] Exported variables. Use attributes for this. Require assembly reloading or manually parsing the script.
 - [ ] Signals declaration (if possible).
 - [ ] Script validation.
 - [ ] Implement `ScriptInstance::set` and `ScriptInstance::get`.
