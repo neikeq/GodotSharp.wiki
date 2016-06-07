@@ -1,4 +1,4 @@
-NOTE: This list contains future tasks that came to my mind when writing it. I may have missed something.
+NOTE: This list contains future tasks that came to my mind when writing it. I may forget something.
 
 - [ ] String
   - [ ] Godot String to System.String marshalling. Already there, but I am not sure I am doing correctly.
