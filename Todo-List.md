@@ -22,7 +22,7 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Implement `Script::get_property_default_value`.
   - Needed it for the default value of exported variables in the Inspector.
 - [ ] References.
-  - [ ] Ref count properly. This is already implemented and may even work. I didn't test it though.
+  - [ ] Ref count properly.
   - [ ] Circular references.
 - [ ] Debugging.
 - [ ] Profiling.
