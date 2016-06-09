@@ -1,20 +1,20 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may forget something.
 
 - [ ] String
-  - [ ] Godot String to System.String marshalling. Already there, but I am not sure I am doing correctly.
-  - [ ] Add extension methods to System.String for the Godot String methods that are missing in System.String (or even for the methods that are already in System.String but with different names).
+  - [ ] Marshalling is already there, but I am not sure it's done correctly.
+  - [ ] Add extension methods to System.String for the Godot String methods that are missing (or even for the methods that are already there but with different names).
 - [ ] Threads.
   - [ ] Attach threads created by Godot using `mono_thread_attach()`.
 - [ ] Bindings.
-  - [ ] Built-in Types. Should we re-write them entirely in C# and P/Invoke (or InternalCall) only performance relevant methods?
-  - [ ] Global Scope.
-  - [ ] Language Scope (`@C#`)
-  - [ ] CamelCase methods. This will probably require improving Godot's method binding.
-  - [ ] Call method directly instead of using Variant call. This will definitely require improving Godot's method binding.
+  - [ ] Built-in Types. Re-write them entirely in C#. If something cannot be done in C#, then use InternalCall (which have better performance over P/Invoke).
+  - [ ] @GlobalScope and @C#.
+    - Math functions should probably go in a Mathf class.
+  - [ ] CamelCase naming of methods. This will probably require improving Godot's binding API.
+  - [ ] Call methods directly instead of using Variant call. This will definitely require improving Godot's binding API.
 - [ ] Cache where possible.
-- [ ] Tool scripts. Use attributes for this.
-- [ ] Exported variables. Use attributes for this. Require assembly reloading or manually parsing the script.
-- [ ] Signals declaration (if possible).
+- [ ] Tool scripts. Use attributes for this. Requires assembly reloading if we want to support live script reloading.
+- [ ] Exported variables. Use attributes for this. Requires assembly reloading or parsing the script somehow.
+- [ ] Signals declaration (if possible, because `add_user_signal` is very complex and verbose).
 - [ ] Script validation.
 - [ ] Implement `ScriptInstance::set` and `ScriptInstance::get`.
   [ ] `set` is implemented but it was not tested. Need to fix `_set` call, which must be multilevel.
@@ -30,13 +30,13 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Loading assemblies from memory.
   - We want this in order to load assemblies from PCK. We can use `mono_image_open_from_data` for this. Problem? It won't load dependencies automatically.
 - [ ] Assembly reloading.
-  - Required for exported variables, tool scripts and live script reloading (maybe for something else too).
-- [ ] Editor integration.
+  - Required for exported variables, tool scripts and live script reloading.
+- [ ] Editor integration. We should not force using an external IDE.
   - [ ] Create projects and solutions automatically when creating a project. Protobuild?
-  - [ ] Creating a C# script should add the script to the project. Protobuild sync?
-  - [ ] Build from the editor. If possible, we should not force the use of an external editor like MonoDevelop. xbuild?
+  - [ ] Automatically add scripts to the C# project/solution.
+  - [ ] Build from the editor. xbuild?
   - [ ] Script editor integration. OmniSharp?
 
-There are some other virtual methods that are not yet implemented. They are marked with a TODO comment in code.
+There are some other virtual methods of the Script API that are not yet implemented. They are marked with a TODO comment in code.
 
 <3
