@@ -1,7 +1,7 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may forget something.
 
 - [ ] String
-  - [ ] Marshalling is already there, but I am not sure it's done correctly.
+  - [ ] Marshalling from System.String to C++ through P/Invoke is already there, but I am not sure it's done correctly. C++ to System.String is not working yet.
   - [ ] Add extension methods to System.String for the Godot String methods that are missing (or even for the methods that are already there but with different names).
 - [ ] Threads.
   - [ ] Attach threads created by Godot using `mono_thread_attach()`.
@@ -14,13 +14,12 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Cache where possible.
 - [ ] Tool scripts. Use attributes for this. Requires assembly reloading if we want to support live script reloading.
 - [ ] Exported variables. Use attributes for this. Requires assembly reloading or parsing the script somehow.
-- [ ] Signals declaration (if possible, because `add_user_signal` is very complex and verbose).
+- [ ] Signals declaration (if possible, because `add_user_signal` is too verbose).
 - [ ] Script validation.
-- [ ] Implement `ScriptInstance::set` and `ScriptInstance::get`.
-  [ ] `set` is implemented but it was not tested. Need to fix `_set` call, which must be multilevel.
-  [ ] `get` is not implemented at all. The problem is that it's a `const` method, so we can't call `_get` from it.
-- [ ] Implement `Script::get_property_default_value`.
-  - Needed it for the default value of exported variables in the Inspector.
+- [x] Implement ScriptInstance setget
+  - [x] `set`
+  - [x] `get`
+  - [ ] Test marshalling with both methods to make sure everything works properly.
 - [ ] References.
   - [ ] Ref count properly.
   - [ ] Circular references.
