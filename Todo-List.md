@@ -1,7 +1,7 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may forget something.
 
 - [ ] String
-  - [ ] Marshalling from System.String to C++ through P/Invoke is already there, but I am not sure it's done correctly. C++ to System.String is not working yet.
+  - [ ] Marshalling from System.String to C++ through P/Invoke is already there, but I am sure it's completely wrong. C++ to System.String is not even there yet.
   - [ ] Add extension methods to System.String for the Godot String methods that are missing (or even for the methods that are already there but with different names).
 - [ ] Threads.
   - [ ] Attach threads created by Godot using `mono_thread_attach()`.
@@ -20,9 +20,9 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
   - [x] `set`
   - [x] `get`
   - [ ] Test marshalling with both methods to make sure everything works properly.
-- [ ] References.
-  - [ ] Ref count properly.
-  - [ ] Circular references.
+- [x] References.
+  - [x] Ref count properly.
+  - [x] Circular references. Tie managed to unmanaged reference lifetime while avoiding a circular reference.
 - [ ] Debugging.
 - [ ] Profiling.
 - [ ] Bundle assemblies with PCK.
