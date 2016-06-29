@@ -1,5 +1,6 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may forget something.
 
+- [ ] Remove glib dependency.
 - [ ] Write our own bindings generator.
 - [ ] String
   - [ ] Marshalling from System.String to C++ through P/Invoke is already there, but I am sure it's completely wrong. C++ to System.String is not even there yet.
