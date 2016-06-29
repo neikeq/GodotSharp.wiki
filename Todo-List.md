@@ -2,8 +2,8 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 
 - [ ] Remove glib dependency.
 - [ ] Write our own bindings generator.
-- [ ] String
-  - [ ] Marshalling from System.String to C++ through P/Invoke is already there, but I am sure it's completely wrong. C++ to System.String is not even there yet.
+- [x] String
+  - [x] String marshalling.
   - [ ] Add extension methods to System.String for the Godot String methods that are missing (or even for the methods that are already there but with different names).
 - [ ] Threads.
   - [ ] Attach threads created by Godot using `mono_thread_attach()`.
