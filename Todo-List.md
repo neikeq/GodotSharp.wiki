@@ -1,12 +1,13 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may forget something.
 
 - [ ] Remove glib dependency.
+- [ ] Research method thunks for faster managed calls.
 - [ ] Write our own bindings generator.
 - [x] String
   - [x] String marshalling.
   - [ ] Add extension methods to System.String for the Godot String methods that are missing (or even for the methods that are already there but with different names).
 - [ ] Threads.
-  - [ ] Attach threads created by Godot using `mono_thread_attach()`.
+  - [ ] Attach threads created by Godot using `mono_thread_attach()`. Waiting for Godot to provide a thread local API.
 - [ ] Bindings.
   - [ ] Built-in Types. Re-write them entirely in C#. If something cannot be done in C#, then use InternalCall (which have better performance over P/Invoke).
   - [ ] @GlobalScope and @C#.
@@ -21,7 +22,6 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [x] Implement ScriptInstance setget
   - [x] `set`
   - [x] `get`
-  - [ ] Test marshalling with both methods to make sure everything works properly.
 - [x] References.
   - [x] Ref count properly.
   - [x] Circular references. Tie managed to unmanaged reference lifetime while avoiding a circular reference.
