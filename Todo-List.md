@@ -1,6 +1,6 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may forget something.
 
-- [ ] Remove glib dependency.
+- [x] Remove glib dependency.
 - [ ] Research method thunks for faster managed calls.
 - [ ] Write our own bindings generator.
 - [x] String
@@ -13,8 +13,8 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
   - [ ] @GlobalScope and @C#.
     - Math functions should probably go in a Mathf class.
   - [ ] CamelCase naming of methods. This will probably require improving Godot's binding API.
-  - [ ] Call methods directly instead of using Variant call. This will definitely require improving Godot's binding API.
-- [ ] Cache where possible.
+  - [x] Replace Variant call with a faster alternative. Done (replaced with `ptrcall`).
+- [x] Cache where possible.
 - [ ] Tool scripts. Use attributes for this. Requires assembly reloading if we want to support live script reloading.
 - [ ] Exported variables. Use attributes for this. Requires assembly reloading or parsing the script somehow.
 - [ ] Signals declaration (if possible, because `add_user_signal` is too verbose).
@@ -28,8 +28,7 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Debugging.
 - [ ] Profiling.
 - [ ] Bundle assemblies with PCK.
-- [ ] Loading assemblies from memory.
-  - We want this in order to load assemblies from PCK. We can use `mono_image_open_from_data` for this. Problem? It won't load dependencies automatically.
+- [x] Loading assemblies from memory.
 - [ ] Assembly reloading.
   - Required for exported variables, tool scripts and live script reloading.
 - [ ] Editor integration. We should not force using an external IDE.
