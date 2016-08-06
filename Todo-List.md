@@ -1,7 +1,7 @@
 NOTE: This list contains future tasks that came to my mind when writing it. I may forget something.
 
 - [x] Remove glib dependency.
-- [ ] Research method thunks for faster managed calls.
+- [ ] Research method thunks for faster managed calls. [#1](https://github.com/neikeq/GodotSharp/issues/1)
 - [ ] Write our own bindings generator.
 - [x] String
   - [x] String marshalling.
@@ -9,16 +9,14 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Threads.
   - [ ] Attach threads created by Godot using `mono_thread_attach()`. Waiting for Godot to provide a thread local API.
 - [ ] Bindings.
-  - [ ] Built-in Types. Re-write them entirely in C#. If something cannot be done in C#, then use InternalCall (which have better performance over P/Invoke).
-  - [ ] @GlobalScope and @C#.
-    - Math functions should probably go in a Mathf class.
+  - [ ] Built-in types and global scope. Re-write entirely in C#. If something cannot be done in C#, then use InternalCall. [#6](https://github.com/neikeq/GodotSharp/issues/6)
   - [ ] CamelCase naming of methods. This will probably require improving Godot's binding API.
   - [x] Replace Variant call with a faster alternative. Done (replaced with `ptrcall`).
 - [x] Cache where possible.
-- [ ] Tool scripts. Use attributes for this. Requires assembly reloading if we want to support live script reloading.
-- [ ] Exported variables. Use attributes for this. Requires assembly reloading or parsing the script somehow.
-- [ ] Signals declaration (if possible, because `add_user_signal` is too verbose).
-- [ ] Script validation.
+- [ ] Tool scripts. [#3](https://github.com/neikeq/GodotSharp/issues/3)
+- [ ] Exported variables. [#4](https://github.com/neikeq/GodotSharp/issues/4)
+- [ ] Signals declaration. [#5](https://github.com/neikeq/GodotSharp/issues/5)
+- [ ] Script validation. Pointless?
 - [x] Implement ScriptInstance setget
   - [x] `set`
   - [x] `get`
@@ -29,9 +27,8 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 - [ ] Profiling.
 - [ ] Bundle assemblies with PCK.
 - [x] Loading assemblies from memory.
-- [ ] Assembly reloading.
-  - Required for exported variables, tool scripts and live script reloading.
-- [ ] Editor integration. We should not force using an external IDE.
+- [ ] Assembly reloading. [#2](https://github.com/neikeq/GodotSharp/issues/2)
+- [ ] Editor integration. We should not force the usage of external IDEs.
   - [ ] Create projects and solutions automatically when creating a project. Protobuild?
   - [ ] Automatically add scripts to the C# project/solution.
   - [ ] Build from the editor. xbuild?
