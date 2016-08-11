@@ -9,42 +9,42 @@ Some of the remaining methods may fit well in the `Godot` class.
 | GDScript | C# |
 | ----- | ----- |
 | Color8 | ? (Constructor in Color?) |
-| abs | Mathf.abs |
-| acos | Mathf.acos |
-| asin | Mathf.asin |
+| abs | Mathf.Abs |
+| acos | Mathf.Acos |
+| asin | Mathf.Asin |
 | assert | ? (Unnecessary?) |
-| atan | Mathf.atan |
-| atan2 | Mathf.atan2 |
+| atan | Mathf.Atan |
+| atan2 | Mathf.Atan2 |
 | bytes2var | ? (static Variant.FromBytes?) |
-| ceil | Mathf.ceil |
-| clamp | Mathf.clamp |
+| ceil | Mathf.Ceil |
+| clamp | Mathf.Clamp |
 | convert | ? |
-| cos | Mathf.cos |
-| cosh | Mathf.cosh |
+| cos | Mathf.Cos |
+| cosh | Mathf.Cosh |
 | deb2linear | ? |
-| decimals | Mathf.decimals ? |
+| decimals | Mathf.Decimals |
 | dectime | ? |
-| deg2rad | Mathf.deg2rad |
+| deg2rad | Mathf.Deg2Rad |
 | dict2inst | ? |
-| ease | Mathf.ease |
-| exp | Mathf.exp |
-| floor | Mathf.floor |
-| fmod | Mathf.fmod (Although unnecessary in C#) |
-| fposmod | Mathf.fposmod |
+| ease | Mathf.Ease |
+| exp | Mathf.Exp |
+| floor | Mathf.Floor |
+| fmod | % operator |
+| fposmod | Mathf.PosMod |
 | funcref | ? |
 | hash | ? |
 | inst2dict | ? |
 | instance_from_id | ? |
-| is_inf | Mathf.is_inf |
-| is_nan | Mathf.is_nan |
-| lerp | Mathf.lerp |
+| is_inf | float.IsInfinity |
+| is_nan | float.IsNaN |
+| lerp | Mathf.Lerp |
 | linear2db | ? |
 | load | ? (Ignore and use ResourceLoader.load?) |
 | log | ? |
-| max | Mathf.max |
-| min | Mathf.min |
-| nearest_po2 | Mathf.nearest_po2 |
-| pow | Mathf.pow |
+| max | Mathf.Max |
+| min | Mathf.Min |
+| nearest_po2 | Mathf.NearestPo2 |
+| pow | Mathf.Pow |
 | preload | ? (Is this even possible?) |
 | print | ? |
 | print_stack | ? |
@@ -52,24 +52,24 @@ Some of the remaining methods may fit well in the `Godot` class.
 | printraw | ? |
 | prints | ? |
 | printt | ? |
-| rad2deg | Mathf.rad2deg |
-| rand_range | Random.rand_range |
-| rand_seed | Random.rand_seed |
-| randf | Random.randf |
-| randi | Random.randi |
-| randomize | Random.randomize |
+| rad2deg | Mathf.Rad2Deg |
+| rand_range | Random.RandRange |
+| rand_seed | Random.RandSeed |
+| randf | Random.Randf |
+| randi | Random.Randi |
+| randomize | Random.Randomize |
 | range | ? |
-| round | Mathf.round |
+| round | Mathf.Round |
 | seed | ? |
-| sign | Mathf.sign |
-| sin | Mathf.sin |
-| sinh | Mathf.sinh |
-| sqrt | Mathf.sqrt |
-| stepify | Mathf.stepify |
+| sign | Mathf.Sign |
+| sin | Mathf.Sin |
+| sinh | Mathf.Sinh |
+| sqrt | Mathf.Sqrt |
+| stepify | Mathf.Stepify |
 | str | ? (instance Override ToString?) |
 | str2var | ? (static Variant.Str2Var?) |
-| tan | Mathf.tan |
-| tanh | Mathf.tanh |
+| tan | Mathf.Tan |
+| tanh | Mathf.Tanh |
 | type_exists | ? |
 | typeof | ? (static Variant.typeof?) |
 | var2bytes | ? (static or instance Variant.ToBytes?) |
@@ -124,3 +124,19 @@ The easy way would be adding all these constants to the `Godot` class.
 | GDScript | C# |
 | ----- | ----- |
 |  - | -  |
+
+## Matrix32
+
+| GDScript | C# |
+| ----- | ----- |
+| basis_xform | BasisTransform |
+| basis_xform_inv | BasisTransformInv |
+| xform | Transform |
+| xform | TransformInv |
+|  |  |
+
+## Quat
+
+| GDScript | C# |
+| ----- | ----- |
+| xform | Transform |
