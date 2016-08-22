@@ -124,19 +124,3 @@ The easy way would be adding all these constants to the `Godot` class.
 | GDScript | C# |
 | ----- | ----- |
 |  - | -  |
-
-## Matrix32
-
-| GDScript | C# |
-| ----- | ----- |
-| basis_xform | BasisTransform |
-| basis_xform_inv | BasisTransformInv |
-| xform | Transform |
-| xform | TransformInv |
-|  |  |
-
-## Quat
-
-| GDScript | C# |
-| ----- | ----- |
-| xform | Transform |
