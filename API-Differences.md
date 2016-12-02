@@ -97,7 +97,7 @@ Singletons provide static methods rather than using the singleton pattern in C#.
 Input.is_action_pressed("ui_down")
 ```
 
-The following types are not provided:
+The following types are NOT provided:
 
 - `TS` (short alias for `TranslationServer`)
 - `VS` (short alias for `VisualServer`)
@@ -192,14 +192,14 @@ Structs cannot have parameterless constructors in C#, therefore `new Quat()` ini
 
 | GDScript | C# |
 | ------ | ------ |
-| Array | List<object> |
-| IntArray | List<int> |
-| RawArray | List<byte> |
-| RealArray | List<float> |
-| StringArray | List<String> |
-| ColorArray | List<Color> |
-| Vector2Array | List<Vector2> |
-| Vector3Array | List<Vector3> |
+| Array | List\<object\> |
+| IntArray | List\<int\> |
+| RawArray | List\<byte\> |
+| RealArray | List\<float\> |
+| StringArray | List\<String\> |
+| ColorArray | List\<Color\> |
+| Vector2Array | List\<Vector2\> |
+| Vector3Array | List\<Vector3\> |
 
 In some exceptional cases a raw array (`type[]`) may be required instead of a List.
 
