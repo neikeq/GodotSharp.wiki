@@ -97,7 +97,7 @@ Singletons provide static methods rather than using the singleton pattern in C#.
 Input.is_action_pressed("ui_down")
 ```
 
-The following types are NOT provided:
+The following type aliases are NOT provided (sadly aliases can't be global in C#):
 
 - `TS` (short alias for `TranslationServer`)
 - `VS` (short alias for `VisualServer`)
@@ -107,7 +107,7 @@ The following types are NOT provided:
 - `SS` (short alias for `SpatialSoundServer`)
 - `SS2D` (short alias for `SpatialSound2DServer`)
 
-If you still want to use them, then you can use the `using` keyword to use an alias:
+If you still want to use them, C# provides the `using` keyword to create an alias:
 
 ``` C#
 using VS = VisualServer;
