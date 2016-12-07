@@ -2,18 +2,18 @@ NOTE: This list contains future tasks that came to my mind when writing it. I ma
 
 - [x] Remove glib dependency.
 - [ ] Research method thunks for faster managed calls. [#1](https://github.com/neikeq/GodotSharp/issues/1)
-- [ ] Write our own bindings generator.
+- [x] Write our own bindings generator.
 - [x] String
   - [x] String marshalling.
-  - [ ] Add extension methods to System.String for the Godot String methods that are missing (or even for the methods that are already there but with different names).
-- [ ] Threads.
-  - [ ] Attach threads created by Godot using `mono_thread_attach()`. Waiting for Godot to provide a thread local API.
+  - [x] Add extension methods to System.String for the Godot String methods that are missing (or even for the methods that are already there but with different names).
+- [x] Threads.
+  - [x] Attach threads created by Godot using `mono_thread_attach()`. Waiting for Godot to provide a thread local API.
 - [ ] Bindings.
-  - [ ] Built-in types and global scope. Re-write entirely in C#. If something cannot be done in C#, then use InternalCall. [#6](https://github.com/neikeq/GodotSharp/issues/6)
+  - [x] Built-in types and global scope. Re-write entirely in C#. If something cannot be done in C#, then use InternalCall. [#6](https://github.com/neikeq/GodotSharp/issues/6)
   - [ ] CamelCase naming of methods. This will probably require improving Godot's binding API.
   - [x] Replace Variant call with a faster alternative. Done (replaced with `ptrcall`).
 - [x] Cache where possible.
-- [ ] Tool scripts. [#3](https://github.com/neikeq/GodotSharp/issues/3)
+- [x] Tool scripts. [#3](https://github.com/neikeq/GodotSharp/issues/3)
 - [ ] Exported variables. [#4](https://github.com/neikeq/GodotSharp/issues/4)
 - [ ] Signals declaration. [#5](https://github.com/neikeq/GodotSharp/issues/5)
 - [ ] Script validation. Pointless?
