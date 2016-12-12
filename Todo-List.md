@@ -1,6 +1,6 @@
 =====
 
-# This list is outdated. You can find the updated kanban [here](https://trello.com/b/v0NclCZs/godotsharp).
+# This list is outdated. You can find an active kanban [here](https://trello.com/b/v0NclCZs/godotsharp).
 
 <br></br>
 
