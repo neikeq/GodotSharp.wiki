@@ -15,6 +15,8 @@ godot --mono-generate-cpp <module-path>/bindings
 
 The previous command will generate a file with the name _mono_glue.cpp_ in the specified directory.
 
+By default the command only generates glue for non-tool classes. That can be changed by passing the `--tools` argument to the previous command.
+
 _NOTE:_ The glue code is already included in the repository so you won't need to generate it most of the time. A reason to generate your own glue would be that the one provided with the module is outdated or that you want to generate extra glue for custom modules.
 
 #### Building without the glue
@@ -30,6 +32,8 @@ godot --mono-generate-cs <cs-project-path>/Generated
 ```
 
 Building this project will output a `GodotSharp.dll` assembly that must be referenced by the Godot C# projects.
+
+By default the command only generates bindings for non-tool classes. That can be changed by passing the `--tools` argument to the previous command.
 
 ## Usage
 
