@@ -27,7 +27,7 @@ The previous command will generate a file with the name _mono_glue.cpp_ in the s
 
 By default the command only generates glue for non-tool classes. That can be changed by passing the `--tools` argument to the previous command.
 
-_NOTE:_ The glue code is already included in the repository so most of the time you won't need to generate it. A reason to generate your own glue would be that the one provided with the module is outdated (or ahead of date) or that you want to generate extra glue for types registered by custom modules.
+_NOTE:_ The glue code is already included in the repository so most of the time you won't need to generate it. A reason to generate your own glue would be that the one provided with the module is outdated (or ahead of date) in relation to the Godot version you are building or that you want to generate extra glue for types registered by custom modules.
 
 #### Building without the glue
 
