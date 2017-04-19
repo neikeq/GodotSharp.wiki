@@ -97,22 +97,6 @@ Singletons provide static methods rather than using the singleton pattern in C#.
 Input.is_action_pressed("ui_down")
 ```
 
-The following type aliases are NOT provided (sadly aliases can't be global in C#):
-
-- `TS` (short alias for `TranslationServer`)
-- `VS` (short alias for `VisualServer`)
-- `AS` (short alias for `AudioServer`)
-- `PS` (short alias for `PhysicsServer`)
-- `PS2D` (short alias for `Physics2DServer`)
-- `SS` (short alias for `SpatialSoundServer`)
-- `SS2D` (short alias for `SpatialSound2DServer`)
-
-If you still want to use them, C# provides the `using` keyword to create an alias:
-
-``` C#
-using VS = VisualServer;
-```
-
 ## String
 
 Use `System.String` (`string`). All the Godot String methods are provided by the `StringExtensions` class as extension methods. Example:
@@ -192,14 +176,14 @@ Structs cannot have parameterless constructors in C#, therefore `new Quat()` ini
 
 | GDScript | C# |
 | ------ | ------ |
-| Array | List\<object\> |
-| IntArray | List\<int\> |
-| RawArray | List\<byte\> |
-| RealArray | List\<float\> |
-| StringArray | List\<String\> |
-| ColorArray | List\<Color\> |
-| Vector2Array | List\<Vector2\> |
-| Vector3Array | List\<Vector3\> |
+| Array | object[] |
+| IntArray | int[] |
+| RawArray | byte[] |
+| RealArray | float[] |
+| StringArray | String[] |
+| ColorArray | Color[] |
+| Vector2Array | Vector2[] |
+| Vector3Array | Vector3[] |
 
 In some exceptional cases a raw array (`type[]`) may be required instead of a List.
 
