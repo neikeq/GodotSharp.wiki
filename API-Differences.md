@@ -124,9 +124,9 @@ str.matchn("*.txt"); // Case insensitive
 str.expr_match("*.txt", false); // Case insensitive
 ```
 
-## Matrix3
+## Basis
 
-Structs cannot have parameterless constructors in C#, therefore `new Matrix3()` initializes all primitive members their default value. **Please, use `Matrix3.Identity`** for the equivalent to `Matrix3()` in GDScript and C++.
+Structs cannot have parameterless constructors in C#, therefore `new Basis()` initializes all primitive members their default value. **Please, use `Basis.Identity`** for the equivalent to `Basis()` in GDScript and C++.
 
 The following methods were converted to properties with their respective names changed:
 
@@ -134,9 +134,9 @@ The following methods were converted to properties with their respective names c
 | ------ | ------ |
 | get_scale() | Scale |
 
-## Matrix32
+## Transform2D
 
-Structs cannot have parameterless constructors in C#, therefore `new Matrix32()` initializes all primitive members their default value. **Please, use `Matrix32.Identity`** for the equivalent to `Matrix32()` in GDScript and C++.
+Structs cannot have parameterless constructors in C#, therefore `new Transform2D()` initializes all primitive members their default value. **Please, use `Transform2D.Identity`** for the equivalent to `Transform2D()` in GDScript and C++.
 
 The following methods were converted to properties with their respective names changed:
 
@@ -177,13 +177,13 @@ Structs cannot have parameterless constructors in C#, therefore `new Quat()` ini
 | GDScript | C# |
 | ------ | ------ |
 | Array | object[] |
-| IntArray | int[] |
-| RawArray | byte[] |
-| RealArray | float[] |
-| StringArray | String[] |
-| ColorArray | Color[] |
-| Vector2Array | Vector2[] |
-| Vector3Array | Vector3[] |
+| PoolIntArray | int[] |
+| PoolByteArray | byte[] |
+| PoolFloatArray | float[] |
+| PoolStringArray | String[] |
+| PoolColorArray | Color[] |
+| PoolVector2Array | Vector2[] |
+| PoolVector3Array | Vector3[] |
 
 In some exceptional cases a raw array (`type[]`) may be required instead of a List.
 
