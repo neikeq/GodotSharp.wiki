@@ -1,3 +1,11 @@
+
+-----
+
+_**This document is outdated. I will update it as soon as possible**_
+
+-----
+
+
 # API Differences
 
 ## @GDScript
