@@ -48,6 +48,6 @@ scons p=x11 target=debug tools=yes mono_glue=no
 
 bin/godot.x11.tools.64 --generate-mono-glue modules/mono/glue
 
-# Now you can build Godot as normal, for example, the editor:
+# Now you can build Godot normally. Example building the editor:
 scons p=x11 target=release_debug tools=yes
 ```
