@@ -31,6 +31,8 @@ godot --generate-mono-glue modules/mono/glue
 
 This command will tell Godot to generate the file _modules/mono/glue/mono_glue.gen.cpp_. Once this file is generated you can build Godot for all the targets you want without repeating this process.
 
+**Do not** build normal binaries with `mono_glue=no`. This option disables C# scripting and therefore must only be used for the binary that will generate the glue sources.
+
 The glue sources must be regenerated every time the Godot API changes. If the API mismatch with the generated glue, Godot will print a console error at startup.
 
 ### Example On Linux
