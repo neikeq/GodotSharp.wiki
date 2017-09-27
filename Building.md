@@ -13,7 +13,7 @@ By default, SCons will try to find Mono in the Windows Registry or via `pkg-conf
 
 GodotSharp is a Godot module. To compile it you must copy the _mono_ directory into the _modules_ folder and follow [Godot's build instructions](http://docs.godotengine.org/en/stable/development/compiling/index.html). The only extra step is to generate the glue sources.
 
-_NOTE: The `target=debug` and `tools=yes` options are the default, but they will be included in this example for clarity._
+_Note: The `target=debug` and `tools=yes` options are the default, but they will be included in this example for clarity._
 
 ### Generating The Glue
 
