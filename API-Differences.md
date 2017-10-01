@@ -134,7 +134,7 @@ str.expr_match("*.txt", false); // Case insensitive
 
 ## Basis
 
-Structs cannot have parameterless constructors in C#, therefore `new Basis()` initializes all primitive members their default value. **Please, use `Basis.Identity`** for the equivalent to `Basis()` in GDScript and C++.
+Structs cannot have parameterless constructors in C#, therefore `new Basis()` initializes all primitive members their default value. **Use `Basis.Identity`** for the equivalent to `Basis()` in GDScript and C++.
 
 The following methods were converted to properties with their respective names changed:
 
@@ -178,9 +178,11 @@ The following methods were converted to properties with their respective names c
 
 ## Quat
 
-Structs cannot have parameterless constructors in C#, therefore `new Quat()` initializes all primitive members their default value. **Please, use `Quat.Identity`** for the equivalent to `Quat()` in GDScript and C++.
+Structs cannot have parameterless constructors in C#, therefore `new Quat()` initializes all primitive members their default value. **Use `Quat.Identity`** for the equivalent to `Quat()` in GDScript and C++.
 
 ## Arrays
+
+_This is temporary, Array is ref-counted so it will need its own type that wraps the native side. PoolArrays will also need their own type to be used the way they are meant to._
 
 | GDScript | C# |
 | ------ | ------ |
@@ -196,6 +198,8 @@ Structs cannot have parameterless constructors in C#, therefore `new Quat()` ini
 In some exceptional cases a raw array (`type[]`) may be required instead of a List.
 
 ## Dictionary
+
+_This is temporary, Dictionary is ref-counted so it will need its own type that wraps the native side._
 
 Use `Dictionary<object, object>`.
 
